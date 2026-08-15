@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/mpt-mcp",
+  "title": "MPT (Ministério Público do Trabalho)",
+  "description": "Looks up records of a person or company at the Labor Public Prosecutor's Office (MPT) from the CPF o",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/mpt-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_mpt"
+    }
+  ]
+}
